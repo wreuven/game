@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Festival Match-3</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="app">
+    <h1>Festival Match-3</h1>
+    <p class="subtitle">Swap adjacent tiles, match 3+, and rack up points.</p>
+    <section class="hud">
+      <div><strong>Score:</strong> <span id="score">0</span></div>
+      <div><strong>Moves:</strong> <span id="moves">30</span></div>
+      <button id="restart" type="button">Restart</button>
+    </section>
+    <canvas id="board" width="640" height="640" aria-label="Match 3 board"></canvas>
+    <p id="status" class="status">Finding tile cuts from uploaded image…</p>
+    <details>
+      <summary>How to play</summary>
+      <ul>
+        <li>Click one tile, then click an adjacent tile to swap.</li>
+        <li>A valid move must create a horizontal or vertical match of 3 or more.</li>
+        <li>Matches clear, tiles fall, and new tiles spawn from the uploaded image set.</li>
+      </ul>
+    </details>
+  </main>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
