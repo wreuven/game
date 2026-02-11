@@ -46,6 +46,24 @@ button {
   color: white;
   font-weight: 700;
   cursor: pointer;
+  transition: background 0.15s, transform 0.1s;
+}
+
+button:hover {
+  background: #8fa3ff;
+  transform: scale(1.05);
+}
+
+button:active {
+  transform: scale(0.97);
+}
+
+#hint {
+  background: #44b078;
+}
+
+#hint:hover {
+  background: #55c88a;
 }
 
 canvas {
